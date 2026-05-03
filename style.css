@@ -1,0 +1,332 @@
+body {
+    font-family: "Arial", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #eef1f5;
+    color: #222;
+}
+
+/* Main Container */
+.container {
+    width: 820px;
+    margin: 30px auto;
+
+    background: #ffffff;
+    padding: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+}
+
+/* Header Section */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.header .left {
+    width: 70%;
+}
+
+.header .left h1 {
+    font-size: 28px;
+    margin: 0;
+    color: #111;
+    letter-spacing: 0.5px;
+}
+
+.header .left p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #444;
+}
+
+.header .right {
+    width: 25%;
+    text-align: right;
+}
+
+.header img {
+    width: 120px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+/* Section Styling */
+.section {
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #111;
+    margin-bottom: 10px;
+    border-left: 4px solid #000;
+    padding-left: 10px;
+    padding-bottom: 4px;
+    border-bottom: 1px dashed #ddd;
+}
+
+/* Paragraph */
+p {
+    line-height: 1.7;
+    font-size: 14px;
+    color: #333;
+    text-align: justify;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+ul li {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Job Section */
+.job {
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px dashed #ddd;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+}
+
+.job h3 {
+    margin: 5px 0;
+    font-size: 15px;
+    color: #111;
+}
+
+.job span {
+    font-weight: normal;
+    color: #666;
+}
+
+.job p {
+    margin: 2px 0 8px;
+    font-size: 13px;
+    color: #444;
+}
+
+.edu-item {
+    margin-bottom: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.edu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+.edu-row .left {
+    width: 70%;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #1f1f1f;
+}
+
+.edu-row .left strong {
+    font-size: 14.5px;
+    color: #111;
+}
+
+
+.edu-row .right {
+    width: 30%;
+    text-align: right;
+    font-size: 13px;
+    color: #555;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+.skill-item {
+    margin-bottom: 10px;
+    padding: 4px 0;
+    border-bottom: 1px solid #f3f3f3;
+}
+
+.skill-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* LEFT SIDE (Skill Name) */
+.skill-row .left {
+    width: 25%;
+    font-size: 14px;
+    color: #111;
+    font-weight: 500;
+}
+
+/* RIGHT SIDE (Description) */
+.skill-row .right {
+    width: 75%;
+    font-size: 14px;
+    color: #444;
+    line-height: 0.9;
+}
+
+
+
+
+/* Print Button */
+.btn-print {
+    display: block;
+    width: 220px;
+    margin: 25px auto;
+    padding: 12px;
+    background: linear-gradient(135deg, #000, #333);
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.btn-print:hover {
+    background: #111;
+    transform: scale(1.03);
+}
+
+
+.declaration-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.declaration-footer .left,
+.declaration-footer .right {
+    width: 50%;
+    font-size: 14px;
+}
+
+.declaration-footer .right {
+    text-align: right;
+}
+.right{
+    position: relative;
+}
+.right p{
+    text-align: right;
+    padding: 0;
+    line-height: 0.8;
+    margin-right: 30px;
+    
+}
+/* Signature Image */
+.signature-img {
+    width: 140px;
+    height: auto;
+    margin: 10px 0;
+    display: inline-block;
+    position: absolute;
+    right: 0;
+    top:-50px
+}
+
+
+
+
+/* Print Mode */
+@media print {
+
+    /* Page setup */
+    @page {
+        size: A4;
+        margin: 10mm;
+        margin-left: 20mm;
+        margin-top: 20mm;
+    }
+
+    body {
+        background: #fff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        font-size: 12px;
+        color: #000;
+    }
+
+    /* Main container */
+    .container {
+        box-shadow: none;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+    }
+
+    /* Hide UI elements */
+    .btn-print {
+        display: none !important;
+    }
+
+    /* Prevent breaking sections */
+    .section,
+    .edu-item,
+    .job,
+    .skill-item {
+        page-break-inside: avoid;
+    }
+
+    /* Improve readability in print */
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 16px;
+        border-bottom: 1px solid #000;
+    }
+
+    p,
+    li {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* Header adjustment for print */
+    .header {
+       
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+    }
+
+    /* Image adjustment */
+    .header img {
+        width: 100px;
+        height: 120px;
+    }
+
+    /* Avoid unwanted colors */
+    * {
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+}
